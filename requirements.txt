@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+numpy==1.26.4
+pandas==2.2.3
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+torch==2.8.0+cpu
+matplotlib==3.9.4
+scikit-learn==1.6.1
+viser==1.1.1
+Pillow==11.3.0

@@ -1,0 +1,29 @@
+Mode: body_features
+Best epoch: 18
+Validation sequence accuracy: 0.9412
+Validation sequence macro F1: 0.9521
+
+              precision    recall  f1-score   support
+
+      attack     0.8750    1.0000    0.9333         7
+     defense     1.0000    0.8571    0.9231         7
+    footwork     1.0000    1.0000    1.0000         3
+
+    accuracy                         0.9412        17
+   macro avg     0.9583    0.9524    0.9521        17
+weighted avg     0.9485    0.9412    0.9409        17
+
+Validation video accuracy: 1.0000
+Validation video macro F1: 1.0000
+
+              precision    recall  f1-score   support
+
+      attack     1.0000    1.0000    1.0000         1
+     defense     1.0000    1.0000    1.0000         1
+    footwork     1.0000    1.0000    1.0000         1
+
+    accuracy                         1.0000         3
+   macro avg     1.0000    1.0000    1.0000         3
+weighted avg     1.0000    1.0000    1.0000         3
+
+Validation results, not independent test results.

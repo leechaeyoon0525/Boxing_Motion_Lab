@@ -1,0 +1,23 @@
+sequence: accuracy=89.43%, macro F1=0.8506
+              precision    recall  f1-score   support
+
+      attack     0.6667    0.7000    0.6829        20
+     defense     0.9636    0.9636    0.9636        55
+    footwork     0.9149    0.8958    0.9053        48
+
+    accuracy                         0.8943       123
+   macro avg     0.8484    0.8532    0.8506       123
+weighted avg     0.8963    0.8943    0.8952       123
+
+video: accuracy=88.89%, macro F1=0.8857
+              precision    recall  f1-score   support
+
+      attack     1.0000    0.6667    0.8000         6
+     defense     1.0000    1.0000    1.0000         6
+    footwork     0.7500    1.0000    0.8571         6
+
+    accuracy                         0.8889        18
+   macro avg     0.9167    0.8889    0.8857        18
+weighted avg     0.9167    0.8889    0.8857        18
+
+Development evaluation only; not independent test results.

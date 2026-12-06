@@ -1,0 +1,9 @@
+﻿fighter,action,frames,seconds,percent_total,percent_classified
+Fighter A,Attack,105,3.5,43.75,100.0
+Fighter A,Defense,0,0.0,0.0,0.0
+Fighter A,Footwork,0,0.0,0.0,0.0
+Fighter A,Unknown,135,4.5,56.25,
+Fighter B,Attack,225,7.5,93.75,93.75
+Fighter B,Defense,0,0.0,0.0,0.0
+Fighter B,Footwork,15,0.5,6.25,6.25
+Fighter B,Unknown,0,0.0,0.0,

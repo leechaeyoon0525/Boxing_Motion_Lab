@@ -1,0 +1,4 @@
+video,windows,true_label,predicted_label,true_class,predicted_class,confidence,correct
+attack/Attack_04,7,0,0,attack,attack,0.4588296115398407,True
+defense/Defense_03,7,1,1,defense,defense,0.7360964417457581,True
+footwork/Footwork_06,3,2,1,footwork,defense,0.9026291966438293,False

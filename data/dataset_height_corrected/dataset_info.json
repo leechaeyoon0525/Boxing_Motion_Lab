@@ -1,0 +1,46 @@
+{
+  "mode": "height_corrected",
+  "fps": 30,
+  "sequence_length": 30,
+  "stride": 15,
+  "seed": 42,
+  "validation_ratio": 0.2,
+  "video_splits": {
+    "attack": {
+      "train": [
+        "Attack_03.npy",
+        "Attack_07.npy",
+        "Attack_06.npy",
+        "Attack_02.npy",
+        "Attack_01.npy"
+      ],
+      "val": [
+        "Attack_04.npy"
+      ]
+    },
+    "defense": {
+      "train": [
+        "Defense_05.npy",
+        "Defense_01.npy",
+        "Defense_02.npy",
+        "Defense_04.npy",
+        "Defense_06.npy"
+      ],
+      "val": [
+        "Defense_03.npy"
+      ]
+    },
+    "footwork": {
+      "train": [
+        "Footwork_05.npy",
+        "Footwork_03.npy",
+        "Footwork_04.npy",
+        "Footwork_01.npy",
+        "Footwork_02.npy"
+      ],
+      "val": [
+        "Footwork_06.npy"
+      ]
+    }
+  }
+}

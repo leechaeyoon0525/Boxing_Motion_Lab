@@ -1,0 +1,151 @@
+{
+  "models": {
+    "D": {
+      "reviewed": 21,
+      "eligible": 16,
+      "excluded": 5,
+      "correct": 8,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "classes": [
+        {
+          "class": "Attack",
+          "support": 7,
+          "predicted": 13,
+          "correct": 6,
+          "precision": 0.46153846153846156,
+          "recall": 0.8571428571428571,
+          "f1": 0.6
+        },
+        {
+          "class": "Defense",
+          "support": 2,
+          "predicted": 1,
+          "correct": 1,
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        {
+          "class": "Footwork",
+          "support": 7,
+          "predicted": 2,
+          "correct": 1,
+          "precision": 0.5,
+          "recall": 0.14285714285714285,
+          "f1": 0.2222222222222222
+        }
+      ],
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          6,
+          0,
+          1
+        ]
+      ],
+      "all_window_predictions": {
+        "Attack": 17,
+        "Defense": 1,
+        "Footwork": 3
+      }
+    },
+    "F": {
+      "reviewed": 21,
+      "eligible": 16,
+      "excluded": 5,
+      "correct": 8,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.38095238095238093,
+      "classes": [
+        {
+          "class": "Attack",
+          "support": 7,
+          "predicted": 15,
+          "correct": 7,
+          "precision": 0.4666666666666667,
+          "recall": 1.0,
+          "f1": 0.6363636363636364
+        },
+        {
+          "class": "Defense",
+          "support": 2,
+          "predicted": 0,
+          "correct": 0,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        {
+          "class": "Footwork",
+          "support": 7,
+          "predicted": 1,
+          "correct": 1,
+          "precision": 1.0,
+          "recall": 0.14285714285714285,
+          "f1": 0.25
+        }
+      ],
+      "confusion_matrix": [
+        [
+          7,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          6,
+          0,
+          1
+        ]
+      ],
+      "all_window_predictions": {
+        "Attack": 19,
+        "Defense": 0,
+        "Footwork": 2
+      }
+    }
+  },
+  "paired_results": {
+    "both_correct": 7,
+    "only_D_correct": 1,
+    "only_F_correct": 1,
+    "both_wrong": 7
+  },
+  "confusion_matrix_labels": [
+    "Attack",
+    "Defense",
+    "Footwork"
+  ],
+  "provenance": {
+    "inputs": [
+      {
+        "source": "Match_01",
+        "sequence_sha256": "de2674deef404f075e2495a143de9161e4f35f01d3d87068060c75d470fb8cc1",
+        "keypoints_sha256": "18e85f9fa92740f76674498e4f6e345b8e6d823ccd8693e2c6987a0e8e7712f3",
+        "video_sha256": "8a51cb4093d36811c983b0ef23442fafbeec42b2729f5664901665a39a7329ae"
+      }
+    ],
+    "manual_labels_sha256": "7389503825862f9c233166821f03bb6302ecc381bceecf4597c4acd1dd243108",
+    "D_checkpoint": "C:\\ai_ml\\Final_Project\\checkpoints\\body_features\\best_mlp.pth",
+    "D_checkpoint_sha256": "3ad31feded636db0bb4fc299ed8ac60248563b524b974a572c685daad8c1ef5b",
+    "D_scaler_sha256": "ba93b129be0cf1cfa1390cecba03aa07f83ad73c6df587f56de76b79c6bccd6e",
+    "F_checkpoint_sha256": "fd27be574fc0ad82216f5d4bfb8478ec3693992c6b8ae62bebc86be36e74c7cb",
+    "F_scaler_sha256": "269599f30643eff082da7ec4a4c05cd9c9ca29a54c798390984f90b3f541383d",
+    "F_reproduction_max_abs_difference": 0.0
+  },
+  "limitations": "Same single 8-second sparring clip, overlapping windows, one user reviewer with AI-assisted label discussion and prior exposure to model predictions. Mixed/Other/Unclear and unclassified frames are not scored. Diagnostic comparison only; not a new independent test or proof of generalization."
+}

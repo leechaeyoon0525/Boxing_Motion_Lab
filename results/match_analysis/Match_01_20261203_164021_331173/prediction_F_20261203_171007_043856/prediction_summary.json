@@ -1,0 +1,79 @@
+{
+  "source": "Match_01.mp4",
+  "model": "F / extra_attack",
+  "fps": 30.0,
+  "frames": 240,
+  "window": 30,
+  "stride": 15,
+  "target_fps": 30.0,
+  "manual_reset_frames": [],
+  "fighters": {
+    "Fighter A": {
+      "tracking_usable_frames": 180,
+      "classified_frames": 105,
+      "coverage_percent": 43.75,
+      "valid_windows": 6,
+      "mean_confidence": 0.8330880573817662,
+      "actions": {
+        "Attack": {
+          "frames": 105,
+          "seconds": 3.5,
+          "percent_total": 43.75,
+          "percent_classified": 100.0
+        },
+        "Defense": {
+          "frames": 0,
+          "seconds": 0.0,
+          "percent_total": 0.0,
+          "percent_classified": 0.0
+        },
+        "Footwork": {
+          "frames": 0,
+          "seconds": 0.0,
+          "percent_total": 0.0,
+          "percent_classified": 0.0
+        },
+        "Unknown": {
+          "frames": 135,
+          "seconds": 4.5,
+          "percent_total": 56.25,
+          "percent_classified": null
+        }
+      }
+    },
+    "Fighter B": {
+      "tracking_usable_frames": 240,
+      "classified_frames": 240,
+      "coverage_percent": 100.0,
+      "valid_windows": 15,
+      "mean_confidence": 0.8521632817573845,
+      "actions": {
+        "Attack": {
+          "frames": 225,
+          "seconds": 7.5,
+          "percent_total": 93.75,
+          "percent_classified": 93.75
+        },
+        "Defense": {
+          "frames": 0,
+          "seconds": 0.0,
+          "percent_total": 0.0,
+          "percent_classified": 0.0
+        },
+        "Footwork": {
+          "frames": 15,
+          "seconds": 0.5,
+          "percent_total": 6.25,
+          "percent_classified": 6.25
+        },
+        "Unknown": {
+          "frames": 0,
+          "seconds": 0.0,
+          "percent_total": 0.0,
+          "percent_classified": null
+        }
+      }
+    }
+  },
+  "note": "Offline window-based predictions, not ground truth or punch counts. Unknown includes invalid tracking and frames not covered by complete windows."
+}

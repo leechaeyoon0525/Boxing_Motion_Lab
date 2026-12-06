@@ -1,0 +1,3 @@
+mode,sequence_accuracy,sequence_macro_f1,video_accuracy,video_macro_f1
+baseline,0.34615384615384615,0.25793650793650796,0.5,0.4000000000000001
+extra_attack,0.9230769230769231,0.9188034188034188,1.0,1.0

@@ -1,0 +1,77 @@
+{
+  "total_reviewed": 21,
+  "eligible_windows": 16,
+  "excluded_windows": 5,
+  "eligible_percent": 76.19047619047619,
+  "label_counts": {
+    "Attack": 7,
+    "Defense": 2,
+    "Footwork": 7,
+    "Mixed": 2,
+    "Other": 3,
+    "Unclear": 0
+  },
+  "correct": 8,
+  "accuracy": 0.5,
+  "classes": [
+    {
+      "class": "Attack",
+      "support": 7,
+      "predicted": 15,
+      "correct": 7,
+      "precision": 0.4666666666666667,
+      "recall": 1.0,
+      "f1": 0.6363636363636364
+    },
+    {
+      "class": "Defense",
+      "support": 2,
+      "predicted": 0,
+      "correct": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "class": "Footwork",
+      "support": 7,
+      "predicted": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "recall": 0.14285714285714285,
+      "f1": 0.25
+    }
+  ],
+  "matches": [
+    {
+      "match": "Match_01",
+      "reviewed": 21,
+      "eligible": 16,
+      "correct": 8,
+      "accuracy": 0.5
+    }
+  ],
+  "confusion_matrix_labels": [
+    "Attack",
+    "Defense",
+    "Footwork"
+  ],
+  "confusion_matrix": [
+    [
+      7,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      1
+    ]
+  ],
+  "limitations": "Single reviewer, overlapping windows, two short match clips. Mixed/Other/Unclear excluded from accuracy; no estimate for unclassified frames. Exploratory evaluation only, not an independent generalization estimate."
+}

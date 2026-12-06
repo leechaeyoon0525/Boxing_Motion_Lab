@@ -1,0 +1,4 @@
+﻿class,support,predicted,correct,precision,recall,f1
+Attack,7,15,7,0.4666666666666667,1.0,0.6363636363636364
+Defense,2,0,0,,0.0,0.0
+Footwork,7,1,1,1.0,0.14285714285714285,0.25

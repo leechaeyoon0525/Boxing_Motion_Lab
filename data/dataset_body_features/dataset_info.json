@@ -1,0 +1,97 @@
+{
+  "mode": "body_features",
+  "fps": 30,
+  "sequence_length": 30,
+  "stride": 15,
+  "seed": 42,
+  "validation_ratio": 0.2,
+  "video_splits": {
+    "attack": {
+      "train": [
+        "Attack_03.npy",
+        "Attack_07.npy",
+        "Attack_06.npy",
+        "Attack_02.npy",
+        "Attack_01.npy"
+      ],
+      "val": [
+        "Attack_04.npy"
+      ]
+    },
+    "defense": {
+      "train": [
+        "Defense_05.npy",
+        "Defense_01.npy",
+        "Defense_02.npy",
+        "Defense_04.npy",
+        "Defense_06.npy"
+      ],
+      "val": [
+        "Defense_03.npy"
+      ]
+    },
+    "footwork": {
+      "train": [
+        "Footwork_05.npy",
+        "Footwork_03.npy",
+        "Footwork_04.npy",
+        "Footwork_01.npy",
+        "Footwork_02.npy"
+      ],
+      "val": [
+        "Footwork_06.npy"
+      ]
+    }
+  },
+  "source_mode": "fps30",
+  "features": [
+    "mean_arm_extension_max",
+    "mean_arm_extension_mean",
+    "mean_elbow_angle_max",
+    "mean_head_horizontal_offset",
+    "mean_head_height",
+    "mean_torso_lean",
+    "mean_knee_angle_mean",
+    "mean_foot_spacing",
+    "mean_foot_height_difference",
+    "mean_wrist_speed_max",
+    "mean_head_speed",
+    "mean_shoulder_speed",
+    "mean_foot_speed_max",
+    "mean_knee_speed_max",
+    "mean_foot_spacing_speed",
+    "std_arm_extension_max",
+    "std_arm_extension_mean",
+    "std_elbow_angle_max",
+    "std_head_horizontal_offset",
+    "std_head_height",
+    "std_torso_lean",
+    "std_knee_angle_mean",
+    "std_foot_spacing",
+    "std_foot_height_difference",
+    "std_wrist_speed_max",
+    "std_head_speed",
+    "std_shoulder_speed",
+    "std_foot_speed_max",
+    "std_knee_speed_max",
+    "std_foot_spacing_speed",
+    "p90_arm_extension_max",
+    "p90_arm_extension_mean",
+    "p90_elbow_angle_max",
+    "p90_head_horizontal_offset",
+    "p90_head_height",
+    "p90_torso_lean",
+    "p90_knee_angle_mean",
+    "p90_foot_spacing",
+    "p90_foot_height_difference",
+    "p90_wrist_speed_max",
+    "p90_head_speed",
+    "p90_shoulder_speed",
+    "p90_foot_speed_max",
+    "p90_knee_speed_max",
+    "p90_foot_spacing_speed"
+  ],
+  "input_size": 45,
+  "speed_lag_frames": 3,
+  "scaler": "train_only"
+}

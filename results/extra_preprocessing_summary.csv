@@ -1,0 +1,5 @@
+﻿class,video,original_fps,used_source_fps,target_fps,original_frames,resampled_frames,sequences
+attack,Attack_Extra_01,29.946524064171122,30.0,30,168,168,10
+attack,Attack_Extra_02,29.87551867219917,30.0,30,84,84,4
+attack,Attack_Extra_03,30.0,30.0,30,110,110,6
+attack,Attack_Extra_04,24.0,24.0,30,42,52,2

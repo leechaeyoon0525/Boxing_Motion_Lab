@@ -1,0 +1,81 @@
+{
+  "source": "Match_02.mp4",
+  "model": "F / extra_attack",
+  "fps": 30.0,
+  "frames": 232,
+  "window": 30,
+  "stride": 15,
+  "target_fps": 30.0,
+  "manual_reset_frames": [
+    168
+  ],
+  "fighters": {
+    "Fighter A": {
+      "tracking_usable_frames": 159,
+      "classified_frames": 150,
+      "coverage_percent": 64.65517241379311,
+      "valid_windows": 8,
+      "mean_confidence": 0.6688266150653362,
+      "actions": {
+        "Attack": {
+          "frames": 30,
+          "seconds": 1.0,
+          "percent_total": 12.931034482758621,
+          "percent_classified": 20.0
+        },
+        "Defense": {
+          "frames": 0,
+          "seconds": 0.0,
+          "percent_total": 0.0,
+          "percent_classified": 0.0
+        },
+        "Footwork": {
+          "frames": 120,
+          "seconds": 4.0,
+          "percent_total": 51.724137931034484,
+          "percent_classified": 80.0
+        },
+        "Unknown": {
+          "frames": 82,
+          "seconds": 2.7333333333333334,
+          "percent_total": 35.3448275862069,
+          "percent_classified": null
+        }
+      }
+    },
+    "Fighter B": {
+      "tracking_usable_frames": 151,
+      "classified_frames": 135,
+      "coverage_percent": 58.189655172413794,
+      "valid_windows": 7,
+      "mean_confidence": 0.8266110337442822,
+      "actions": {
+        "Attack": {
+          "frames": 90,
+          "seconds": 3.0,
+          "percent_total": 38.793103448275865,
+          "percent_classified": 66.66666666666666
+        },
+        "Defense": {
+          "frames": 0,
+          "seconds": 0.0,
+          "percent_total": 0.0,
+          "percent_classified": 0.0
+        },
+        "Footwork": {
+          "frames": 45,
+          "seconds": 1.5,
+          "percent_total": 19.396551724137932,
+          "percent_classified": 33.33333333333333
+        },
+        "Unknown": {
+          "frames": 97,
+          "seconds": 3.2333333333333334,
+          "percent_total": 41.810344827586206,
+          "percent_classified": null
+        }
+      }
+    }
+  },
+  "note": "Offline window-based predictions, not ground truth or punch counts. Unknown includes invalid tracking and frames not covered by complete windows."
+}

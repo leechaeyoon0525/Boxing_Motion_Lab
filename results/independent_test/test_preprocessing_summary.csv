@@ -1,0 +1,7 @@
+﻿class,video,original_fps,target_fps,original_frames,resampled_frames,sequences
+attack,Attack_Test_01,30.0,30,73,73,3
+attack,Attack_Test_02,30.0,30,71,71,3
+defense,Defense_Test_01,30.0,30,82,82,4
+defense,Defense_Test_02,30.0,30,67,67,3
+footwork,Footwork_Test_01,30.0,30,67,67,3
+footwork,Footwork_Test_02,30.0,30,179,179,10

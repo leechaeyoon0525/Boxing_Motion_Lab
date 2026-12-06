@@ -1,0 +1,13 @@
+mode,fold,held_out,sequence_accuracy,video_accuracy
+baseline,1,attack/Attack_04; defense/Defense_03; footwork/Footwork_06,0.47058823529411764,0.6666666666666666
+baseline,2,attack/Attack_03; defense/Defense_05; footwork/Footwork_05,0.0,0.0
+baseline,3,attack/Attack_07; defense/Defense_01; footwork/Footwork_03,0.7142857142857143,0.6666666666666666
+baseline,4,attack/Attack_06; defense/Defense_02; footwork/Footwork_04,0.6086956521739131,0.3333333333333333
+baseline,5,attack/Attack_02; defense/Defense_04; footwork/Footwork_01,0.8421052631578947,0.6666666666666666
+baseline,6,attack/Attack_01; defense/Defense_06; footwork/Footwork_02,0.38461538461538464,0.3333333333333333
+body_features,1,attack/Attack_04; defense/Defense_03; footwork/Footwork_06,0.9411764705882353,1.0
+body_features,2,attack/Attack_03; defense/Defense_05; footwork/Footwork_05,0.5,0.3333333333333333
+body_features,3,attack/Attack_07; defense/Defense_01; footwork/Footwork_03,0.9285714285714286,1.0
+body_features,4,attack/Attack_06; defense/Defense_02; footwork/Footwork_04,0.9565217391304348,1.0
+body_features,5,attack/Attack_02; defense/Defense_04; footwork/Footwork_01,0.7368421052631579,0.6666666666666666
+body_features,6,attack/Attack_01; defense/Defense_06; footwork/Footwork_02,1.0,1.0
